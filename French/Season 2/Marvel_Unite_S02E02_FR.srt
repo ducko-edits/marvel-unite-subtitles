@@ -1,0 +1,3237 @@
+﻿1
+00:00:13,158 --> 00:00:14,201
+Sors-moi de là.
+
+2
+00:00:16,704 --> 00:00:17,955
+<i>Systèmes de propulsion hors ligne.</i>
+
+3
+00:00:18,080 --> 00:00:19,481
+Alors redémarre, bon sang !
+
+4
+00:00:40,310 --> 00:00:41,979
+<i>Attention. Intégrité des vitres compromise.</i>
+
+5
+00:00:42,104 --> 00:00:43,647
+Sans blague ?
+
+6
+00:00:47,109 --> 00:00:48,110
+Combien de temps pour la propulsion ?
+
+7
+00:00:48,193 --> 00:00:49,194
+<i>Calcul en cours.</i>
+
+8
+00:00:52,447 --> 00:00:55,534
+<i>Intégrité des vitres 31%.
+Déploiement des contre-mesures.</i>
+
+9
+00:00:55,742 --> 00:00:56,869
+Suspends l'ordre !
+
+10
+00:00:58,662 --> 00:01:00,706
+<i>Intégrité des vitres 19%.</i>
+
+12
+00:01:00,914 --> 00:01:01,957
+<i>Mesures offensives recommandées.</i>
+
+13
+00:01:02,040 --> 00:01:03,375
+Attends !
+
+14
+00:01:06,628 --> 00:01:08,505
+<i>Intégrité des vitres 1%.</i>
+
+15
+00:01:08,589 --> 00:01:09,715
+Maintenant !
+
+16
+00:01:20,142 --> 00:01:21,768
+<i>Systèmes de propulsion en ligne.</i>
+
+17
+00:01:21,935 --> 00:01:23,103
+Accélération maximale ! Maintenant !
+
+18
+00:01:39,161 --> 00:01:40,537
+Active le décollage vertical !
+
+19
+00:01:40,704 --> 00:01:41,705
+<i>Systèmes de vol endommagés.</i>
+
+20
+00:01:41,788 --> 00:01:43,749
+Alors active les caméras de guidage !
+
+21
+00:01:47,127 --> 00:01:48,128
+Donne-moi le volant !
+
+22
+00:01:55,886 --> 00:01:57,012
+Passe-moi l'Agent Hill.
+
+23
+00:01:57,221 --> 00:01:58,430
+<i>Réseau de communications endommagé.</i>
+
+24
+00:01:59,097 --> 00:02:00,140
+Bon, qu'est-ce qui n'est pas endommagé ?
+
+25
+00:02:00,349 --> 00:02:02,476
+<i>La climatisation est 100% opérationnelle.</i>
+
+26
+00:02:14,279 --> 00:02:15,322
+<i>Trafic droit devant.</i>
+
+27
+00:02:15,489 --> 00:02:16,365
+Donne-moi un itinéraire de rechange.
+
+28
+00:02:16,531 --> 00:02:18,283
+<i>Alerte trafic sur Roosevelt Bridge.</i>
+
+29
+00:02:18,492 --> 00:02:19,701
+<i>Tous les véhicules sont à l'arrêt.</i>
+
+30
+00:02:19,910 --> 00:02:23,330
+<i>17th Avenue dégagée dans trois rues,
+droit devant.</i>
+
+11
+00:03:59,760 --> 00:04:00,969
+<i>Attention. Approche d'une intersection.</i>
+
+31
+00:04:09,853 --> 00:04:12,105
+Fais-moi disparaître des radars !
+
+32
+00:04:12,314 --> 00:04:14,024
+<i>Calcul de l'itinéraire vers un lieu sûr.</i>
+
+33
+00:05:18,869 --> 00:05:21,520
+<i>♪ Yo, écoutez bien, voici l'histoire</i>
+
+34
+00:05:21,589 --> 00:05:25,958
+<i>♪ D'un petit gars qui
+vit dans un monde bleu</i>
+
+35
+00:05:26,029 --> 00:05:28,794
+<i>♪ Et toute la journée, toute la nuit
+et tout ce qu'il voit</i>
+
+36
+00:05:29,869 --> 00:05:34,158
+<i>♪ Est juste bleu comme lui
+à l'intérieur comme à l'extérieur</i>
+
+37
+00:05:34,229 --> 00:05:37,438
+<i>♪ Bleue est sa maison
+avec une petite fenêtre bleue</i>
+
+38
+00:05:37,509 --> 00:05:38,999
+<i>♪ Et une Corvette bleue</i>
+
+39
+00:05:39,149 --> 00:05:42,551
+<i>♪ Et tout est bleu
+pour lui et lui-même</i>
+
+40
+00:05:42,749 --> 00:05:44,478
+<i>♪ Et tout le monde autour</i>
+
+41
+00:05:44,549 --> 00:05:46,995
+<i>♪ Parce qu'il n'a personne... ♪</i>
+
+42
+00:05:52,789 --> 00:05:54,029
+Une demi-heure avant minuit.
+
+43
+00:05:55,349 --> 00:05:56,350
+- Hé, tu veux...
+- Tony Stark ?
+
+44
+00:05:56,429 --> 00:05:57,669
+- Super discours, mec !
+- Je gère, mon pote.
+
+45
+00:05:57,789 --> 00:05:59,439
+J'ai fait un discours ? C'était comment ?
+
+46
+00:05:59,509 --> 00:06:00,795
+- Édifiant.
+- Inintelligible.
+
+47
+00:06:00,909 --> 00:06:01,910
+- Vraiment ?
+- Mmm-hmm.
+
+48
+00:06:01,989 --> 00:06:02,990
+C'est mon genre préféré.
+Un combo gagnant.
+
+49
+00:06:03,149 --> 00:06:04,958
+- Où est-ce qu'on va ?
+- Euh, faire de l'exploration.
+
+50
+00:06:05,029 --> 00:06:06,076
+Probablement dans ta chambre
+
+51
+00:06:06,149 --> 00:06:07,275
+parce que je veux aussi
+explorer tes recherches.
+
+52
+00:06:07,349 --> 00:06:08,350
+D'accord, tu peux voir mes recherches,
+
+53
+00:06:08,429 --> 00:06:10,397
+mais c'est...
+Il n'y aura pas d'autre exploration.
+
+54
+00:06:10,469 --> 00:06:11,709
+M. Stark.
+
+55
+00:06:11,789 --> 00:06:12,756
+Ho Yinsen.
+
+56
+00:06:12,829 --> 00:06:13,830
+Ah, je rencontre enfin
+un homme appelé "Ho".
+
+57
+00:06:13,949 --> 00:06:14,916
+Venez là.
+
+58
+00:06:14,989 --> 00:06:18,232
+J'aimerais vous
+présenter notre invité, le Dr Wu.
+
+59
+00:06:18,509 --> 00:06:19,795
+- Oh, ce type. Hé.
+- M. Stark.
+
+60
+00:06:19,949 --> 00:06:21,790
+Vous êtes cardiologue.
+
+61
+00:06:21,829 --> 00:06:24,196
+Elle va avoir besoin
+d'un cardiologue après que je...
+
+62
+00:06:27,109 --> 00:06:28,918
+- Au revoir.
+- Peut-être une autre fois ?
+
+63
+00:06:31,286 --> 00:06:33,095
+M. Stark !
+
+64
+00:06:33,286 --> 00:06:34,970
+Oh, waouh ! Hé, Tony !
+
+65
+00:06:35,806 --> 00:06:38,650
+Aldrich Killian.
+Je suis un grand fan de votre travail.
+
+66
+00:06:38,926 --> 00:06:39,927
+- Mon travail ?
+- Qui ne l'est pas ? Il parle de moi.
+
+67
+00:06:40,286 --> 00:06:42,527
+Eh bien, bien sûr, mais, Mme Hansen,
+
+68
+00:06:42,686 --> 00:06:46,054
+mon organisation suit
+vos recherches depuis le MIT.
+
+69
+00:06:46,206 --> 00:06:47,207
+Ouais, c'est complet.
+
+70
+00:06:48,046 --> 00:06:49,696
+Waouh, il a réussi.
+Il a passé le videur.
+
+71
+00:06:49,846 --> 00:06:50,927
+Tu vas à quel étage, mon pote ?
+
+72
+00:06:51,006 --> 00:06:52,496
+Ça, c'est
+une question pertinente.
+
+73
+00:06:52,686 --> 00:06:53,767
+Le premier étage, en fait,
+
+74
+00:06:53,846 --> 00:06:55,769
+d'une proposition
+que je monte moi-même.
+
+75
+00:06:55,966 --> 00:06:59,687
+C'est un groupe de réflexion privé
+appelé Advanced Idea Mechanics.
+
+76
+00:06:59,926 --> 00:07:01,337
+- Euh...
+- Elle prend les deux.
+
+77
+00:07:01,446 --> 00:07:03,687
+Une à jeter et une pour ne pas appeler.
+
+78
+00:07:03,846 --> 00:07:07,453
+"Advanced Idea Mechanics" ou "AIM",
+pour faire court. Vous saisissez ?
+
+79
+00:07:07,526 --> 00:07:10,006
+- Je vois ça, c'est sur ton T-shirt.
+- Oh !
+
+80
+00:07:10,486 --> 00:07:12,693
+Mesdames, suivez le mulet.
+Les femmes d'abord.
+
+81
+00:07:12,846 --> 00:07:14,450
+Merci, je vous appellerai.
+
+82
+00:07:17,206 --> 00:07:19,413
+Je suis titillé par l'idée
+de travailler avec vous.
+
+83
+00:07:19,566 --> 00:07:20,727
+- Ouais ?
+- Je vais larguer ces clowns.
+
+84
+00:07:20,846 --> 00:07:22,566
+On se voit
+sur le toit dans cinq minutes.
+
+85
+00:07:22,606 --> 00:07:24,176
+Je vais juste essayer
+de me rincer le bec très vite.
+
+86
+00:07:24,246 --> 00:07:25,327
+Tu vois de quoi je parle ?
+
+87
+00:07:25,406 --> 00:07:26,407
+On se voit là-haut.
+
+88
+00:07:26,566 --> 00:07:27,897
+Tu l'as dit.
+
+89
+00:07:27,916 --> 00:07:30,362
+Allez !
+Je croyais que ce n'était qu'une théorie.
+
+90
+00:07:30,556 --> 00:07:31,762
+Eh bien, ça l'était.
+
+91
+00:07:31,836 --> 00:07:33,565
+Si j'ai raison, on peut accéder à la zone
+du cerveau
+
+92
+00:07:33,636 --> 00:07:34,637
+- qui régit la réparation...
+- Waouh.
+
+93
+00:07:34,716 --> 00:07:36,077
+...et la recoder chimiquement.
+
+94
+00:07:36,116 --> 00:07:38,562
+C'est incroyable. Essentiellement,
+tu pirates le...
+
+95
+00:07:38,636 --> 00:07:39,757
+...système d'exploitation...
+
+96
+00:07:39,796 --> 00:07:41,236
+- ...génétique d'un organisme vivant.
+- Exactement.
+
+97
+00:07:41,516 --> 00:07:42,597
+- Oui.
+- Waouh.
+
+98
+00:07:42,676 --> 00:07:43,677
+Est-ce que...
+Tu peux...
+
+99
+00:07:43,756 --> 00:07:45,281
+- Quoi ?
+- Tu peux éviter de toucher ma plante ?
+
+100
+00:07:45,436 --> 00:07:47,086
+Elle n'est pas...
+Elle n'aime pas ça. Elle préfère...
+
+101
+00:07:47,276 --> 00:07:49,165
+Elle n'est pas comme les autres.
+Allez. Allons dans la chambre.
+
+102
+00:07:49,516 --> 00:07:51,280
+- Happy...
+- Hmm. C'est mignon...
+
+103
+00:07:51,356 --> 00:07:52,801
+Laisse son ficus tranquille.
+
+104
+00:07:52,916 --> 00:07:53,963
+Parce que...
+Et, non, sérieusement, arrête.
+
+105
+00:07:54,036 --> 00:07:55,037
+Et tu commences par les plantes.
+
+106
+00:07:55,156 --> 00:07:56,157
+- Pour l'instant, ouais.
+- Hein.
+
+107
+00:07:56,316 --> 00:07:58,478
+J'appelle ça EXTREMIS.
+
+108
+00:07:59,956 --> 00:08:01,196
+- Eh bien, c'est...
+- Application humaine.
+
+109
+00:08:01,276 --> 00:08:02,482
+Exactement, exactement.
+
+110
+00:08:02,756 --> 00:08:04,676
+- Revitalisation dendritique.
+- C'est révolutionnaire.
+
+111
+00:08:04,796 --> 00:08:06,082
+- Prévention des maladies...
+- Changer le monde.
+
+112
+00:08:06,156 --> 00:08:07,646
+...même la repousse des membres.
+
+113
+00:08:09,076 --> 00:08:10,521
+Tu es la femme la plus douée
+que j'aie jamais rencontrée.
+
+114
+00:08:10,676 --> 00:08:11,837
+Waouh.
+
+115
+00:08:11,916 --> 00:08:14,522
+- En Suisse.
+- Hmm. C'est mieux.
+
+116
+00:08:14,596 --> 00:08:16,598
+- Oh, tu te fais des films.
+- Cette semaine.
+
+117
+00:08:16,836 --> 00:08:18,725
+Tu y as presque
+cru, n'est-ce pas ?
+
+118
+00:08:29,676 --> 00:08:31,360
+C'est de ça que je parle,
+le bug.
+
+119
+00:08:31,436 --> 00:08:32,722
+As-tu vérifié
+l'algorithme de la télomérase ?
+
+120
+00:08:32,876 --> 00:08:33,923
+- Le quoi ?
+- À terre !
+
+121
+00:08:34,436 --> 00:08:36,359
+Restez à terre ! Restez à terre, patron.
+
+122
+00:08:36,516 --> 00:08:38,006
+- C'est bon.
+- Restez à terre.
+
+123
+00:08:38,156 --> 00:08:40,204
+Tu... Tu es...
+Tu es sur moi. J'y suis arrivé.
+
+124
+00:08:41,276 --> 00:08:42,437
+C'était quoi ce bordel ?
+
+125
+00:08:44,116 --> 00:08:45,845
+- Qu'est-ce que c'était ?
+- C'est un bug dans mon travail. C'est...
+
+126
+00:08:46,156 --> 00:08:47,487
+Elle venait d'en parler.
+Les bugs, ça arrive.
+
+127
+00:08:47,676 --> 00:08:48,623
+Ce n'est pas le bug de l'an 2000.
+
+128
+00:08:48,626 --> 00:08:50,310
+Hé ! Bonne Année !
+
+129
+00:08:50,466 --> 00:08:51,627
+- Bonne Année.
+- Bonne Année.
+
+130
+00:08:51,786 --> 00:08:53,072
+Très bien.
+On se voit demain matin. Bonne nuit.
+
+131
+00:08:53,146 --> 00:08:54,227
+- Ça va ?
+- Ouais.
+
+132
+00:08:54,306 --> 00:08:55,786
+- Je serai juste dehors.
+- D'accord, super.
+
+133
+00:09:22,300 --> 00:09:24,300
+<i>Tu sais qui je suis.</i>
+
+134
+00:09:45,939 --> 00:09:49,192
+Trop mignon. C'est vraiment gentil.
+
+135
+00:09:50,151 --> 00:09:51,194
+Salut.
+
+136
+00:09:51,444 --> 00:09:52,612
+Je dois y aller, par contre.
+
+137
+00:09:53,404 --> 00:09:54,614
+D'accord. À plus.
+
+138
+00:09:55,782 --> 00:09:57,408
+Ma tante, elle est un peu insomniaque.
+
+139
+00:09:59,160 --> 00:10:00,161
+Ouais.
+
+140
+00:10:01,788 --> 00:10:02,830
+Hé, si vous voulez...
+
+141
+00:10:03,039 --> 00:10:05,208
+Si vous voulez,
+vous pouvez utiliser ma machine.
+
+142
+00:10:05,416 --> 00:10:06,960
+Ça vous coûtera moins cher que
+celle du sous-sol.
+
+143
+00:10:07,877 --> 00:10:09,295
+Ah oui ? Ça coûte combien ?
+
+144
+00:10:10,254 --> 00:10:11,965
+Une tasse de café ?
+
+145
+00:10:15,009 --> 00:10:16,386
+Merci, mais
+
+146
+00:10:16,970 --> 00:10:18,638
+j'ai déjà une tournée en bas,
+
+147
+00:10:18,846 --> 00:10:21,683
+et vous n'avez vraiment pas envie
+de mes affaires d'hôpital dans votre machine.
+
+148
+00:10:21,891 --> 00:10:24,894
+Je viens de finir ma garde
+aux maladies infectieuses, alors...
+
+149
+00:10:25,103 --> 00:10:27,063
+Eh bien, je vais garder mes distances.
+
+150
+00:10:27,271 --> 00:10:28,398
+Pas trop, j'espère.
+
+151
+00:10:31,526 --> 00:10:32,944
+Et je crois que vous avez laissé
+votre chaîne hi-fi allumée.
+
+152
+00:10:34,570 --> 00:10:36,030
+C'est vrai. Merci.
+
+153
+00:10:36,239 --> 00:10:37,240
+Ouais.
+
+154
+00:11:23,036 --> 00:11:24,787
+Je ne me souviens pas
+de vous avoir donné une clé.
+
+155
+00:11:26,706 --> 00:11:28,791
+Vous croyez vraiment
+que j'en ai besoin d'une ?
+
+156
+00:11:30,793 --> 00:11:32,420
+Ma femme m'a mis à la porte.
+
+157
+00:11:34,005 --> 00:11:35,256
+Je ne savais pas que vous étiez marié.
+
+158
+00:11:36,883 --> 00:11:38,968
+Il y a beaucoup de choses
+que vous ignorez sur moi.
+
+159
+00:11:39,719 --> 00:11:41,637
+Je sais, Nick. C'est bien le problème.
+
+160
+00:11:56,319 --> 00:11:59,781
+Je suis désolé de faire ça, mais
+je n'avais nulle part d'autre où aller.
+
+161
+00:12:07,038 --> 00:12:08,456
+Qui d'autre est au courant
+pour votre femme ?
+
+162
+00:12:11,167 --> 00:12:12,293
+Juste...
+
+163
+00:12:14,879 --> 00:12:16,631
+Mes amis.
+
+164
+00:12:16,923 --> 00:12:18,382
+C'est ce que nous sommes ?
+
+165
+00:12:19,092 --> 00:12:20,468
+Ça dépend de vous.
+
+166
+00:12:38,945 --> 00:12:42,448
+Ne faites confiance à personne.
+
+167
+00:12:45,493 --> 00:12:46,536
+Captain Rogers ?
+
+168
+00:12:48,579 --> 00:12:49,580
+Captain,
+
+169
+00:12:49,872 --> 00:12:51,874
+Je suis l'Agent 13 du Service Spécial
+du S.H.I.E.L.D.
+
+170
+00:12:52,166 --> 00:12:53,209
+Kate ?
+
+171
+00:12:54,836 --> 00:12:55,920
+On m'a assignée à votre protection.
+
+172
+00:12:56,129 --> 00:12:57,296
+Sur l'ordre de qui ?
+
+173
+00:12:58,548 --> 00:12:59,549
+Le sien.
+
+174
+00:13:04,746 --> 00:13:06,164
+Foxtrot est à terre, il ne répond plus.
+
+175
+00:13:06,373 --> 00:13:07,374
+J'ai besoin des urgences.
+
+176
+00:13:07,582 --> 00:13:09,084
+<i>Est-ce qu'on a la position du tireur ?</i>
+
+177
+00:13:09,793 --> 00:13:11,086
+Dites-leur que je suis à sa poursuite.
+
+178
+00:14:14,490 --> 00:14:16,158
+Tu es en retard.
+
+179
+00:14:17,242 --> 00:14:20,496
+Les réjouissances peuvent parfois être
+un fardeau plus lourd que la bataille.
+
+180
+00:14:20,662 --> 00:14:22,164
+C'est que tu t'y prends
+mal pour l'un des deux.
+
+181
+00:14:23,082 --> 00:14:25,000
+Peut-être.
+
+182
+00:14:25,167 --> 00:14:27,002
+Comment vont les étoiles ?
+
+183
+00:14:27,169 --> 00:14:28,837
+Elles brillent toujours.
+
+184
+00:14:29,004 --> 00:14:31,799
+D'ici, je peux voir neuf royaumes
+et dix mille milliards d'âmes.
+
+185
+00:14:36,678 --> 00:14:39,431
+Te souviens-tu de ce que je t'ai appris
+sur la Convergence ?
+
+186
+00:14:39,598 --> 00:14:40,682
+Oui.
+
+187
+00:14:40,933 --> 00:14:43,185
+L'alignement des mondes.
+
+188
+00:14:43,352 --> 00:14:45,062
+Elle approche, n'est-ce pas ?
+
+189
+00:14:45,312 --> 00:14:49,191
+L'univers n'a pas vu cette merveille
+depuis avant le début de ma garde.
+
+190
+00:14:50,234 --> 00:14:53,445
+Peu peuvent la sentir.
+Encore moins peuvent la voir.
+
+191
+00:14:54,863 --> 00:14:57,407
+Mais bien que ses effets
+puissent être dangereux,
+
+192
+00:14:58,242 --> 00:15:01,078
+elle est vraiment magnifique.
+
+193
+00:15:02,371 --> 00:15:03,831
+Je ne vois rien.
+
+194
+00:15:03,914 --> 00:15:07,543
+Ou, peut-être,
+ce n'est pas la beauté que tu cherches.
+
+195
+00:15:13,382 --> 00:15:14,716
+Comment va-t-elle ?
+
+196
+00:15:14,883 --> 00:15:16,802
+Elle est plutôt intelligente, ta mortelle.
+
+197
+00:15:16,927 --> 00:15:18,178
+Elle ne le sait pas encore,
+
+198
+00:15:18,262 --> 00:15:20,764
+mais elle étudie
+la Convergence elle aussi.
+
+199
+00:15:20,931 --> 00:15:22,141
+Même...
+
+200
+00:15:23,892 --> 00:15:25,310
+Quoi ?
+
+201
+00:15:28,147 --> 00:15:29,565
+Je ne peux plus la voir.
+
+202
+00:16:01,988 --> 00:16:03,198
+Est-ce qu'il va s'en sortir ?
+
+203
+00:16:03,281 --> 00:16:04,741
+Je ne sais pas.
+
+204
+00:16:06,368 --> 00:16:07,786
+Parlez-moi du tireur.
+
+205
+00:16:07,994 --> 00:16:10,121
+Il est rapide. Fort.
+
+206
+00:16:13,083 --> 00:16:14,334
+Il avait un bras métallique.
+
+207
+00:16:19,673 --> 00:16:20,924
+Balistique ?
+
+208
+00:16:21,550 --> 00:16:25,011
+Trois balles, sans rayures.
+Totalement intraçables.
+
+209
+00:16:25,220 --> 00:16:26,471
+De fabrication soviétique.
+
+210
+00:16:27,472 --> 00:16:28,473
+Ouais.
+
+211
+00:16:29,558 --> 00:16:30,767
+Il est en tachycardie ventriculaire.
+
+212
+00:16:30,976 --> 00:16:32,644
+- Chariot d'urgence en route.
+- Infirmière, aidez-moi avec le champ.
+
+213
+00:16:32,811 --> 00:16:33,979
+- La tension chute.
+- Défibrillateur !
+
+214
+00:16:36,815 --> 00:16:38,233
+Chargez à 100.
+
+215
+00:16:38,441 --> 00:16:39,818
+Me faites pas ça, Nick.
+
+216
+00:16:40,026 --> 00:16:41,278
+Reculez.
+
+217
+00:16:41,528 --> 00:16:42,654
+Trois, deux,
+
+218
+00:16:42,988 --> 00:16:44,573
+un. On dégage.
+
+219
+00:16:46,032 --> 00:16:47,409
+- Pouls ?
+- Pas de pouls.
+
+220
+00:16:47,701 --> 00:16:48,827
+Ok, à 200, s'il vous plaît.
+
+221
+00:16:48,952 --> 00:16:50,036
+Reculez !
+
+222
+00:16:50,245 --> 00:16:52,497
+Trois, deux, un. On dégage !
+
+223
+00:16:52,622 --> 00:16:53,665
+Donnez-moi de l'épinéphrine !
+
+224
+00:16:54,958 --> 00:16:55,917
+Pouls ?
+
+225
+00:16:56,001 --> 00:16:57,002
+Négatif.
+
+226
+00:16:59,713 --> 00:17:01,673
+Me faites pas ça, Nick.
+Me faites pas ça.
+
+227
+00:17:21,860 --> 00:17:22,986
+Quelle heure est-il ?
+
+228
+00:17:23,069 --> 00:17:24,154
+1h03, Docteur.
+
+229
+00:17:26,364 --> 00:17:29,034
+Heure du décès, 1h03 du matin.
+
+230
+00:18:06,529 --> 00:18:08,114
+Je dois l'emmener.
+
+231
+00:18:22,087 --> 00:18:23,171
+Natasha.
+
+232
+00:18:37,018 --> 00:18:38,061
+Natasha !
+
+233
+00:18:39,729 --> 00:18:40,980
+Pourquoi Fury était dans ton appartement ?
+
+234
+00:18:43,108 --> 00:18:44,109
+Je n'en sais rien.
+
+235
+00:18:44,317 --> 00:18:45,777
+Cap, ils te veulent
+de retour au S.H.I.E.L.D.
+
+236
+00:18:46,403 --> 00:18:47,445
+Ouais, donne-moi une seconde.
+
+237
+00:18:47,570 --> 00:18:48,571
+Ils te veulent tout de suite.
+
+238
+00:18:49,906 --> 00:18:51,241
+D'accord.
+
+239
+00:18:54,411 --> 00:18:56,496
+Tu mens très mal.
+
+240
+00:19:02,544 --> 00:19:04,212
+<i>Équipe S.T.R.I.K.E.,
+escortez Captain Rogers</i>
+
+241
+00:19:04,462 --> 00:19:06,798
+<i>au S.H.I.E.L.D.
+immédiatement pour interrogatoire.</i>
+
+242
+00:19:06,965 --> 00:19:08,425
+Je lui ai dit.
+
+243
+00:19:15,557 --> 00:19:16,933
+- On y va.
+- Ouais.
+
+244
+00:19:18,685 --> 00:19:19,769
+S.T.R.I.K.E., en mouvement.
+
+245
+00:19:49,844 --> 00:19:51,209
+Tu peux réguler ?
+
+246
+00:19:51,364 --> 00:19:52,331
+Oui, je peux réguler.
+
+247
+00:19:52,404 --> 00:19:53,530
+- Tu en es sûr ?
+- Oui.
+
+248
+00:20:04,084 --> 00:20:05,495
+C'est une bonne fournée.
+
+249
+00:20:06,964 --> 00:20:09,044
+- Ne dis pas que j'ai jamais rien fait pour toi.
+- Merci.
+
+250
+00:20:11,364 --> 00:20:13,526
+Je veux dire, pour ta compréhension.
+
+251
+00:20:22,084 --> 00:20:23,085
+Je suis désolé, mon pote.
+
+252
+00:20:39,124 --> 00:20:40,489
+Qu'est-ce que tu fais, mon pote ?
+
+253
+00:20:40,564 --> 00:20:41,929
+T'es de sortie tout seul ?
+Une petite soirée en amoureux ?
+
+254
+00:20:42,004 --> 00:20:43,085
+Tu vas voir ton film de filles préféré,
+peut-être ?
+
+255
+00:20:43,604 --> 00:20:45,368
+Ouais, un petit film
+qui s'appelle La Fête est Finie,
+
+256
+00:20:45,444 --> 00:20:47,333
+avec toi et ta copine camée.
+
+257
+00:20:47,404 --> 00:20:48,405
+Voici le ticket.
+
+258
+00:20:49,284 --> 00:20:50,845
+Sans blague. Ça ne t'appartient pas.
+
+259
+00:21:17,284 --> 00:21:18,331
+Savin !
+
+260
+00:21:19,324 --> 00:21:20,485
+À l'aide !
+
+261
+00:21:20,644 --> 00:21:22,373
+Aidez-moi !
+
+262
+00:22:47,724 --> 00:22:50,534
+<i>Histoire vraie
+sur les biscuits chinois.</i>
+
+263
+00:22:50,604 --> 00:22:51,969
+<i>Ils ont l'air chinois.</i>
+
+264
+00:22:52,044 --> 00:22:54,934
+<i>Leur nom sonne chinois.</i>
+
+265
+00:22:55,364 --> 00:22:59,130
+<i>Mais ce sont en fait
+une invention américaine.</i>
+
+266
+00:22:59,204 --> 00:23:04,005
+<i>C'est pourquoi ils sont creux,
+remplis de mensonges</i>
+
+267
+00:23:04,084 --> 00:23:06,246
+<i>et laissent un mauvais goût dans la bouche.</i>
+
+268
+00:23:07,444 --> 00:23:12,086
+<i>Mes disciples viennent de détruire
+une autre vulgaire contrefaçon américaine.</i>
+
+269
+00:23:12,924 --> 00:23:15,495
+<i>Le Chinese Theatre.</i>
+
+270
+00:23:15,844 --> 00:23:18,085
+<i>Monsieur le Président,</i>
+
+271
+00:23:18,164 --> 00:23:20,451
+<i>Je sais que cela doit devenir frustrant.</i>
+
+272
+00:23:21,124 --> 00:23:25,846
+<i>Mais cette saison de terreur
+touche à sa fin.</i>
+
+273
+00:23:25,964 --> 00:23:28,092
+<i>Et ne vous inquiétez pas,</i>
+
+274
+00:23:28,204 --> 00:23:29,968
+<i>le grand final approche.</i>
+
+275
+00:23:30,324 --> 00:23:31,405
+<i>Votre remise de diplôme.</i>
+
+276
+00:23:43,221 --> 00:23:44,264
+Captain Rogers.
+
+277
+00:23:44,514 --> 00:23:45,766
+Voisin.
+
+278
+00:23:48,226 --> 00:23:49,519
+Captain.
+
+279
+00:23:49,978 --> 00:23:50,979
+Je suis Alexander Pierce.
+
+280
+00:23:51,605 --> 00:23:53,023
+Monsieur, c'est un honneur.
+
+281
+00:23:53,231 --> 00:23:54,274
+L'honneur est pour moi, Captain.
+
+282
+00:23:54,483 --> 00:23:56,943
+Mon père a servi dans la 101ème.
+Entrez.
+
+283
+00:23:58,236 --> 00:24:00,739
+Cette photo a été prise cinq ans
+après ma rencontre avec Nick,
+
+284
+00:24:00,947 --> 00:24:03,325
+quand j'étais au
+Département d'État à Bogota.
+
+285
+00:24:03,533 --> 00:24:05,994
+Les rebelles de l'E.L.N.
+ont pris l'ambassade,
+
+286
+00:24:06,203 --> 00:24:10,457
+et la sécurité m'a fait sortir,
+mais les rebelles ont pris des otages.
+
+287
+00:24:10,916 --> 00:24:14,127
+Nick était le Chef Adjoint
+de l'antenne du S.H.I.E.L.D. là-bas,
+
+288
+00:24:14,294 --> 00:24:15,587
+et il vient me voir avec un plan.
+
+289
+00:24:15,796 --> 00:24:17,631
+Il veut prendre le bâtiment d'assaut
+par les égouts.
+
+290
+00:24:17,839 --> 00:24:20,592
+J'ai dit : "Non, on va négocier."
+
+291
+00:24:21,635 --> 00:24:25,180
+Il s'est avéré que l'E.L.N. ne négociait pas,
+alors ils ont donné l'ordre d'exécuter.
+
+292
+00:24:25,389 --> 00:24:27,516
+Ils ont pris d'assaut le sous-sol,
+et qu'est-ce qu'ils trouvent ?
+
+293
+00:24:27,724 --> 00:24:29,142
+Ils le trouvent vide.
+
+294
+00:24:30,394 --> 00:24:32,229
+Nick avait ignoré mon ordre direct,
+
+295
+00:24:32,437 --> 00:24:35,774
+et mené une opération militaire
+non autorisée sur le sol étranger,
+
+296
+00:24:36,483 --> 00:24:38,568
+et sauvé la vie d'une douzaine
+de responsables politiques,
+
+297
+00:24:38,902 --> 00:24:39,986
+y compris ma fille.
+
+298
+00:24:40,153 --> 00:24:41,738
+Alors vous lui avez donné une promotion.
+
+299
+00:24:41,947 --> 00:24:43,490
+Je n'ai jamais eu
+de raison de le regretter.
+
+300
+00:24:45,742 --> 00:24:47,786
+Captain, pourquoi Nick était
+dans votre appartement hier soir ?
+
+301
+00:24:51,873 --> 00:24:52,958
+Je l'ignore.
+
+302
+00:24:54,209 --> 00:24:55,544
+Saviez-vous qu'il était sur écoute ?
+
+303
+00:24:56,461 --> 00:24:58,755
+Oui, parce que Nick me l'a dit.
+
+304
+00:24:59,256 --> 00:25:01,716
+Vous a-t-il dit que c'était
+lui qui l'avait mis sur écoute ?
+
+305
+00:25:08,473 --> 00:25:09,683
+Je veux que vous voyiez quelque chose.
+
+306
+00:25:10,642 --> 00:25:11,852
+<i>Qui t'a engagé, Batroc ?</i>
+
+307
+00:25:12,185 --> 00:25:13,145
+C'est en direct ?
+
+308
+00:25:13,520 --> 00:25:16,898
+Ouais, ils l'ont chopé hier soir
+dans une planque pas très sûre à Alger.
+
+309
+00:25:18,024 --> 00:25:21,194
+Vous dites que c'est un suspect ?
+L'assassinat n'est pas le rayon de Batroc.
+
+310
+00:25:21,611 --> 00:25:24,197
+Non, non. C'est plus compliqué que ça.
+
+311
+00:25:24,364 --> 00:25:26,950
+Batroc a été engagé anonymement
+pour attaquer le <i>Lemurian Star</i>.
+
+312
+00:25:27,159 --> 00:25:30,662
+Et il a été contacté par email
+et payé par virement bancaire,
+
+313
+00:25:31,371 --> 00:25:35,250
+et ensuite l'argent a transité
+par 17 comptes fictifs.
+
+314
+00:25:35,876 --> 00:25:37,711
+Le dernier allant à une société holding
+
+315
+00:25:37,878 --> 00:25:40,088
+qui était enregistrée au nom
+d'un certain Jacob Veech.
+
+316
+00:25:40,297 --> 00:25:41,590
+Suis-je censé savoir qui c'est ?
+
+317
+00:25:41,798 --> 00:25:43,800
+Peu probable.
+Veech est mort il y a six ans.
+
+318
+00:25:44,217 --> 00:25:46,928
+Sa dernière adresse
+était le 1435 Elmhurst Drive.
+
+319
+00:25:47,679 --> 00:25:50,974
+Quand j'ai rencontré Nick pour la
+première fois, sa mère vivait au 1437.
+
+320
+00:25:52,642 --> 00:25:55,937
+Vous dites que Fury
+a engagé les pirates ? Pourquoi ?
+
+321
+00:25:56,438 --> 00:25:58,106
+La théorie dominante
+
+322
+00:25:59,191 --> 00:26:01,985
+c'était que le détournement était
+une couverture pour l'acquisition
+
+323
+00:26:02,194 --> 00:26:04,571
+et la vente de renseignements classifiés.
+
+324
+00:26:06,406 --> 00:26:09,201
+La vente a mal tourné et
+ça a conduit à la mort de Nick.
+
+325
+00:26:12,370 --> 00:26:15,123
+Si vous connaissiez vraiment Nick Fury,
+vous sauriez que c'est faux.
+
+326
+00:26:16,374 --> 00:26:18,460
+Pourquoi croyez-vous qu'on discute ?
+
+327
+00:26:22,088 --> 00:26:24,633
+J'ai pris un siège au Conseil
+non pas parce que je le voulais,
+
+328
+00:26:24,841 --> 00:26:28,595
+mais parce que Nick me l'a demandé,
+parce que nous étions tous les deux réalistes.
+
+329
+00:26:30,096 --> 00:26:34,392
+Nous savions que, malgré toute la diplomatie,
+les poignées de main et la rhétorique,
+
+330
+00:26:35,227 --> 00:26:37,604
+pour construire un monde vraiment meilleur
+
+331
+00:26:38,313 --> 00:26:41,483
+ça implique parfois de devoir
+démolir l'ancien.
+
+332
+00:26:43,735 --> 00:26:45,153
+Et ça fait des ennemis.
+
+333
+00:26:47,447 --> 00:26:50,325
+Ces gens qui vous traitent de pourri
+parce que vous avez le cran
+
+334
+00:26:50,534 --> 00:26:53,286
+de mettre les mains dans la boue et d'essayer
+de construire quelque chose de mieux.
+
+335
+00:26:54,704 --> 00:26:57,374
+Et l'idée que ces gens
+puissent se réjouir aujourd'hui
+
+336
+00:26:58,833 --> 00:27:01,294
+me met vraiment, vraiment en colère.
+
+337
+00:27:05,382 --> 00:27:07,551
+Captain, vous êtes le dernier
+à avoir vu Nick vivant.
+
+338
+00:27:07,634 --> 00:27:09,636
+Je ne crois pas que ce soit un accident.
+
+339
+00:27:10,220 --> 00:27:11,805
+Et je ne crois pas que
+vous le pensiez non plus.
+
+340
+00:27:14,057 --> 00:27:15,850
+Donc, je vais redemander.
+
+341
+00:27:16,226 --> 00:27:18,061
+Pourquoi était-il là ?
+
+342
+00:27:20,981 --> 00:27:23,275
+Il m'a dit de ne faire
+confiance à personne.
+
+343
+00:27:25,527 --> 00:27:27,737
+Je me demande si ça l'incluait lui.
+
+344
+00:27:32,576 --> 00:27:33,827
+Je suis désolé.
+
+345
+00:27:33,994 --> 00:27:35,287
+Ce furent ses derniers mots.
+
+346
+00:27:36,913 --> 00:27:38,123
+Excusez-moi.
+
+347
+00:27:41,585 --> 00:27:43,003
+Captain,
+
+348
+00:27:43,211 --> 00:27:46,214
+quelqu'un a assassiné mon ami
+et je vais découvrir pourquoi.
+
+349
+00:27:47,257 --> 00:27:49,676
+Quiconque se mettra en travers
+de mon chemin, le regrettera.
+
+350
+00:27:51,052 --> 00:27:52,429
+Quiconque.
+
+351
+00:27:55,348 --> 00:27:56,808
+Compris.
+
+352
+00:28:14,132 --> 00:28:15,550
+Contrôle des Opérations.
+
+353
+00:28:15,758 --> 00:28:17,135
+<i>Confirmé.</i>
+
+354
+00:28:18,511 --> 00:28:20,763
+Maintenez tout le personnel 
+S.T.R.I.K.E. sur place.
+
+355
+00:28:20,847 --> 00:28:22,181
+- Compris.
+- Oui, monsieur.
+
+356
+00:28:22,390 --> 00:28:23,599
+- Police scientifique.
+- <i>Confirmé.</i>
+
+357
+00:28:23,808 --> 00:28:24,976
+Cap.
+
+358
+00:28:25,351 --> 00:28:26,352
+Rumlow.
+
+359
+00:28:35,945 --> 00:28:38,698
+La police scientifique a trouvé des fibres
+sur le toit qu'ils veulent nous montrer.
+
+360
+00:28:38,865 --> 00:28:40,450
+Vous voulez que je prépare
+l'équipe d'intervention ?
+
+361
+00:28:40,658 --> 00:28:42,201
+Non, attendons de voir
+ce que c'est d'abord.
+
+362
+00:28:42,368 --> 00:28:43,453
+D'accord.
+
+363
+00:28:55,214 --> 00:28:57,008
+Quel est le statut pour le moment ?
+
+364
+00:28:58,217 --> 00:28:59,844
+- Niveau administration.
+- <i>Confirmé.</i>
+
+365
+00:29:00,428 --> 00:29:01,846
+Pardon.
+
+366
+00:29:10,104 --> 00:29:12,356
+Je suis désolé pour
+ce qui est arrivé avec Fury.
+
+367
+00:29:12,565 --> 00:29:14,525
+C'est tordu, ce qui lui est arrivé.
+
+368
+00:29:14,734 --> 00:29:16,068
+Merci.
+
+369
+00:29:35,004 --> 00:29:36,047
+Archives.
+
+370
+00:29:36,255 --> 00:29:37,381
+<i>Confirmé.</i>
+
+371
+00:29:53,147 --> 00:29:55,066
+Avant qu'on ne commence,
+
+372
+00:29:55,775 --> 00:29:57,777
+est-ce que quelqu'un veut sortir ?
+
+373
+00:30:31,936 --> 00:30:33,688
+Mobilisez les unités
+S.T.R.I.K.E., 25ème étage.
+
+374
+00:30:48,828 --> 00:30:50,329
+Whoa, grand gaillard.
+
+375
+00:30:51,455 --> 00:30:54,125
+Je veux juste que vous sachiez, Cap,
+ce n'est pas personnel !
+
+376
+00:31:05,886 --> 00:31:07,013
+J'ai comme l'impression
+que c'est personnel.
+
+377
+00:31:16,022 --> 00:31:18,024
+Lâchez le bouclier
+et mettez les mains en l'air !
+
+378
+00:31:34,749 --> 00:31:37,209
+Rendez-vous, Rogers ! Ouvrez cette porte !
+
+379
+00:31:37,627 --> 00:31:39,045
+Vous n'avez nulle part où aller !
+
+380
+00:31:58,898 --> 00:31:59,982
+Vous vous foutez de moi ?
+
+381
+00:32:00,066 --> 00:32:02,193
+Il se dirige vers le garage.
+Verrouillez le pont.
+
+382
+00:32:13,704 --> 00:32:16,791
+<i>Déposez les armes, Captain Rogers.
+Déposez les armes.</i>
+
+383
+00:32:17,249 --> 00:32:19,418
+<i>Je répète, déposez les armes.</i>
+
+384
+00:33:07,874 --> 00:33:09,000
+- Salut.
+- Oh !
+
+385
+00:33:09,274 --> 00:33:10,958
+Ça vous ennuie de laisser ça allumé ?
+
+386
+00:33:11,674 --> 00:33:12,835
+Bien sûr.
+
+387
+00:33:18,954 --> 00:33:23,278
+Le dimanche soir c'est <i>Downton Abbey.</i>
+
+388
+00:33:24,074 --> 00:33:26,998
+C'est sa série. Il trouve ça élégant.
+
+389
+00:33:29,754 --> 00:33:31,722
+Encore une chose. Assurez-vous que
+tout le monde porte son badge.
+
+390
+00:33:31,794 --> 00:33:33,000
+Il est très à cheval
+sur ce genre de choses.
+
+391
+00:33:33,074 --> 00:33:36,203
+En plus, mes gars
+ne laisseront entrer personne sans.
+
+392
+00:33:36,274 --> 00:33:38,322
+Nous attendons l'arrivée
+de Tony Stark.
+
+393
+00:33:38,394 --> 00:33:40,034
+Nous espérons qu'il nous donnera
+la réaction...
+
+394
+00:33:40,074 --> 00:33:41,678
+Sa réaction
+à la dernière attaque.
+
+395
+00:33:41,874 --> 00:33:43,675
+M. Stark, bonjour.
+
+396
+00:33:44,274 --> 00:33:47,676
+Nos sources nous disent que tous les signes
+pointent vers une autre attaque du Mandarin.
+
+397
+00:33:48,314 --> 00:33:49,884
+Avez-vous autre chose à nous dire ?
+
+398
+00:33:49,954 --> 00:33:52,958
+Hé, M. Stark. Quand est-ce que
+quelqu'un va tuer ce type ?
+
+399
+00:33:53,794 --> 00:33:54,795
+Je dis ça comme ça.
+
+400
+00:33:57,914 --> 00:33:59,962
+C'est ce que vous voulez ?
+
+401
+00:34:02,154 --> 00:34:03,804
+Voici un petit message pour les fêtes
+
+402
+00:34:03,914 --> 00:34:06,315
+que je voulais envoyer au Mandarin.
+
+403
+00:34:06,394 --> 00:34:08,795
+Je ne savais juste pas
+comment le formuler jusqu'à présent.
+
+404
+00:34:09,474 --> 00:34:12,523
+Je m'appelle Tony Stark
+et je n'ai pas peur de toi.
+
+405
+00:34:12,594 --> 00:34:15,677
+Je sais que tu es un lâche.
+J'ai donc décidé
+
+406
+00:34:16,474 --> 00:34:17,999
+que tu venais de mourir, l'ami.
+
+407
+00:34:18,514 --> 00:34:20,198
+Je vais venir chercher le corps.
+
+408
+00:34:20,514 --> 00:34:23,040
+Pas de politique ici.
+Juste une bonne vieille vengeance.
+
+409
+00:34:23,674 --> 00:34:26,359
+Pas de Pentagone,
+il n'y a que toi et moi.
+
+410
+00:34:26,674 --> 00:34:30,281
+Et au cas où tu serais un homme,
+voici mon adresse.
+
+411
+00:34:30,354 --> 00:34:33,836
+10880 Malibu Point.
+
+412
+00:34:33,914 --> 00:34:36,121
+90265.
+
+413
+00:34:36,194 --> 00:34:38,037
+Je laisserai la porte ouverte.
+
+414
+00:34:38,114 --> 00:34:39,314
+C'est bien ce que tu voulais, non ?
+
+415
+00:34:42,594 --> 00:34:44,198
+Envoyez la facture.
+
+416
+00:35:11,605 --> 00:35:12,981
+Jane !
+
+417
+00:35:13,565 --> 00:35:14,858
+Où diable étais-tu ?
+
+418
+00:35:15,191 --> 00:35:16,610
+Dis-moi que tu n'as pas appelé la police.
+
+419
+00:35:16,693 --> 00:35:17,819
+Qu'est-ce que tu voulais que je fasse ?
+
+420
+00:35:17,944 --> 00:35:19,738
+- Ne pas appeler la police.
+- J'étais paniquée.
+
+421
+00:35:19,821 --> 00:35:21,031
+Tu appelles les flics,
+ils appellent le FBI.
+
+422
+00:35:21,114 --> 00:35:23,033
+Et avant qu'on s'en rende compte,
+on a le S.H.I.E.L.D. qui débarque
+
+423
+00:35:23,241 --> 00:35:24,701
+- et nous fait une "Zone 51".
+- Jane.
+
+424
+00:35:24,784 --> 00:35:26,870
+Nous avions une anomalie
+gravitationnelle stable.
+
+425
+00:35:26,953 --> 00:35:28,246
+Nous avions un accès libre.
+
+426
+00:35:28,580 --> 00:35:30,874
+Notre seule concurrence
+avait dix ans !
+
+427
+00:35:31,041 --> 00:35:32,584
+Jane ! Tu as disparu pendant cinq heures.
+
+428
+00:35:33,126 --> 00:35:34,419
+Quoi ?
+
+429
+00:35:41,217 --> 00:35:42,886
+C'est bizarre.
+
+430
+00:36:04,449 --> 00:36:05,867
+Typique.
+
+431
+00:36:06,618 --> 00:36:07,661
+Jane.
+
+432
+00:36:10,330 --> 00:36:13,083
+Désolée. Il fallait que je m'assure
+que tu étais bien réel.
+
+433
+00:36:13,249 --> 00:36:14,751
+C'est une journée très étrange.
+
+434
+00:36:14,918 --> 00:36:16,419
+Je le suis. Jane, qu'est-ce que...
+
+435
+00:36:16,836 --> 00:36:17,879
+Où étais-tu ?
+
+436
+00:36:18,088 --> 00:36:19,089
+Où étais-tu ?
+
+437
+00:36:20,006 --> 00:36:21,341
+Heimdall ne peut pas te voir.
+
+438
+00:36:21,508 --> 00:36:23,259
+J'étais exactement là où tu m'as laissée.
+
+439
+00:36:23,510 --> 00:36:25,595
+J'ai attendu, puis j'ai pleuré,
+
+440
+00:36:25,720 --> 00:36:27,263
+puis j'ai été te chercher.
+
+441
+00:36:27,430 --> 00:36:28,973
+Tu as dit que tu allais revenir.
+
+442
+00:36:29,140 --> 00:36:31,476
+Je sais, je sais,
+mais le Bifrost a été détruit.
+
+443
+00:36:31,643 --> 00:36:33,186
+Les neuf royaumes ont basculé
+dans le chaos.
+
+444
+00:36:33,311 --> 00:36:35,480
+Des guerres faisaient rage,
+des pillards ravageaient tout.
+
+445
+00:36:36,022 --> 00:36:37,649
+J'ai dû mettre un terme à ce carnage.
+
+446
+00:36:39,234 --> 00:36:42,987
+Comme excuse, ce n'est pas terrible.
+
+447
+00:36:43,071 --> 00:36:45,907
+Mais je t'ai vu à la télé.
+Tu étais à New York !
+
+448
+00:36:46,825 --> 00:36:49,536
+Jane, je me suis battu pour te protéger
+des dangers de mon monde,
+
+449
+00:36:49,619 --> 00:36:51,413
+mais j'avais tort.
+
+450
+00:36:51,579 --> 00:36:53,456
+J'étais un imbécile.
+
+451
+00:36:54,332 --> 00:36:57,794
+Mais je crois que le destin
+nous a réunis.
+
+452
+00:36:59,879 --> 00:37:02,924
+Jane, je ne sais pas où tu étais, ni ce qui
+s'est passé, mais je sais une chose...
+
+453
+00:37:03,758 --> 00:37:04,759
+Quoi ?
+
+454
+00:37:06,010 --> 00:37:07,053
+Je sais...
+
+455
+00:37:08,263 --> 00:37:09,389
+Vraiment ?
+
+456
+00:37:10,890 --> 00:37:11,975
+Vraiment quoi ?
+
+457
+00:37:12,600 --> 00:37:13,727
+Quoi ?
+
+458
+00:37:14,310 --> 00:37:15,311
+Hé !
+
+459
+00:37:17,063 --> 00:37:18,523
+C'est toi qui fait ça ?
+
+460
+00:37:22,902 --> 00:37:24,320
+On est un peu occupés
+en ce moment.
+
+461
+00:37:24,738 --> 00:37:27,407
+Je suis presque sûr
+qu'on est en train de se faire arrêter.
+
+462
+00:37:27,657 --> 00:37:28,658
+Ne bouge pas.
+
+463
+00:37:30,076 --> 00:37:33,663
+Regarde-toi,
+toujours aussi musclé et tout.
+
+464
+00:37:33,747 --> 00:37:35,415
+Comment va l'espace ?
+
+465
+00:37:35,498 --> 00:37:37,625
+L'espace va bien.
+
+466
+00:37:37,751 --> 00:37:39,002
+Excusez-moi.
+
+467
+00:37:39,169 --> 00:37:40,253
+- Vous êtes Jane Foster ?
+- Oui.
+
+468
+00:37:40,336 --> 00:37:41,337
+Connaissez-vous cet homme ?
+
+469
+00:37:42,881 --> 00:37:44,007
+C'est mon stagiaire.
+
+470
+00:37:45,175 --> 00:37:46,342
+Le stagiaire de mon stagiaire.
+
+471
+00:37:46,468 --> 00:37:48,470
+C'est une propriété privée et
+vous vous y êtes tous introduits.
+
+472
+00:37:48,553 --> 00:37:49,846
+Vous allez devoir me suivre.
+
+473
+00:37:55,643 --> 00:37:56,644
+Jane.
+
+474
+00:37:57,437 --> 00:37:59,397
+- Jane.
+- Thor ?
+
+475
+00:37:59,731 --> 00:38:00,732
+Ça va ?
+
+476
+00:38:00,940 --> 00:38:02,108
+Qu'est-ce qui vient de se passer ?
+
+477
+00:38:02,692 --> 00:38:05,195
+Mettez vos mains sur vos têtes.
+Reculez.
+
+478
+00:38:05,278 --> 00:38:06,321
+Cette femme n'est pas bien.
+
+479
+00:38:06,404 --> 00:38:07,405
+Elle est dangereuse.
+
+480
+00:38:08,406 --> 00:38:09,741
+Moi aussi.
+
+481
+00:38:10,742 --> 00:38:12,869
+Demande d'intervention d'officiers armés
+sur les lieux.
+
+482
+00:38:13,244 --> 00:38:14,871
+- Accroche-toi à moi.
+- Qu'est-ce que tu fais ?
+
+483
+00:38:23,213 --> 00:38:25,256
+Bordel de merde.
+
+484
+00:38:52,742 --> 00:38:54,786
+Il va falloir refaire ça.
+
+485
+00:38:55,245 --> 00:38:56,246
+Salut.
+
+486
+00:38:59,082 --> 00:39:01,251
+Bienvenue à Asgard.
+
+487
+00:39:03,116 --> 00:39:06,325
+<i>J'ai compilé une base de données sur
+le Mandarin pour vous, monsieur,</i>
+
+488
+00:39:06,436 --> 00:39:10,646
+<i>provenant des interceptions du
+S.H.I.E.L.D., du FBI et de la CIA.</i>
+
+489
+00:39:10,716 --> 00:39:13,287
+<i>Lancement de la reconstruction
+virtuelle de la scène de crime.</i>
+
+490
+00:39:15,436 --> 00:39:19,236
+Bon. Qu'est-ce qu'on a là ?
+
+491
+00:39:19,316 --> 00:39:23,640
+Le nom est un ancien titre de guerre
+chinois signifiant "conseilleur du roi".
+
+492
+00:39:23,716 --> 00:39:27,038
+Tactiques de guérilla sud-américaines.
+
+493
+00:39:27,116 --> 00:39:29,562
+Il parle comme un prédicateur baptiste.
+
+494
+00:39:29,636 --> 00:39:34,005
+Il y a beaucoup de mise en scène ici.
+Beaucoup de théâtralité. Éteint.
+
+495
+00:39:34,076 --> 00:39:37,637
+<i>La chaleur de l'explosion dépassait
+les 3 000 degrés Celsius.</i>
+
+496
+00:39:37,756 --> 00:39:41,363
+<i>Toute personne dans un rayon de
+11 mètres a été vaporisée instantanément.</i>
+
+497
+00:39:41,436 --> 00:39:44,121
+Aucune partie de bombe trouvée dans
+un rayon de 5 km du Chinese Theatre ?
+
+498
+00:39:44,196 --> 00:39:45,197
+<i>Non, monsieur.</i>
+
+499
+00:39:47,236 --> 00:39:48,237
+Parle-moi, Happy.
+
+500
+00:40:07,036 --> 00:40:08,879
+Quand est-ce qu'une bombe
+n'est pas une bombe ?
+
+501
+00:40:20,276 --> 00:40:21,641
+Des victimes militaires ?
+
+502
+00:40:21,716 --> 00:40:23,957
+<i>Pas selon les dossiers publics, monsieur.</i>
+
+503
+00:40:24,036 --> 00:40:26,164
+Remets les signatures thermogéniques.
+
+504
+00:40:26,236 --> 00:40:27,965
+Prends en compte les 3 000 degrés.
+
+505
+00:40:28,036 --> 00:40:30,767
+<i>Le cloud Oracle a terminé l'analyse.</i>
+
+506
+00:40:30,836 --> 00:40:31,917
+<i>Accès aux satellites</i>
+
+507
+00:40:31,996 --> 00:40:35,887
+<i>et traçage des occurrences thermogéniques
+des 12 derniers mois.</i>
+
+508
+00:40:36,556 --> 00:40:39,002
+Retire tous les endroits où il y a eu
+une attaque du Mandarin.
+
+509
+00:40:44,836 --> 00:40:46,076
+Non.
+
+510
+00:40:51,356 --> 00:40:53,597
+Ça. Tu es sûr que ce n'est
+pas une des siennes ?
+
+511
+00:40:53,676 --> 00:40:56,156
+<i>Cela précède toute attaque
+connue du Mandarin.</i>
+
+512
+00:40:56,236 --> 00:40:59,080
+<i>L'incident concernait l'utilisation
+d'une bombe pour faciliter un suicide.</i>
+
+513
+00:40:59,156 --> 00:41:00,999
+Agrandis la zone.
+
+514
+00:41:01,716 --> 00:41:04,083
+<i>La signature thermique est
+remarquablement similaire.</i>
+
+515
+00:41:04,756 --> 00:41:06,201
+<i>3 000 degrés Celsius.</i>
+
+516
+00:41:07,996 --> 00:41:10,078
+Ça fait deux militaires.
+
+517
+00:41:10,876 --> 00:41:12,116
+Tu as déjà été dans le Tennessee, Jarvis ?
+
+518
+00:41:12,556 --> 00:41:15,036
+<i>Création d'un plan de vol
+pour le Tennessee.</i>
+
+519
+00:41:21,036 --> 00:41:22,117
+On est toujours en alerte maximale ?
+
+520
+00:41:22,236 --> 00:41:24,637
+On est censés être en état de...
+
+521
+00:41:24,716 --> 00:41:25,842
+...verrouillage de sécurité total.
+
+522
+00:41:25,916 --> 00:41:27,757
+Allez, j'ai menacé un terroriste.
+C'est qui ?
+
+523
+00:41:28,916 --> 00:41:30,486
+<i>Je ne peux faire que ce que
+je peux, monsieur,</i>
+
+524
+00:41:30,556 --> 00:41:34,481
+<i>quand vous donnez votre adresse
+personnelle à la presse mondiale.</i>
+
+525
+00:41:43,876 --> 00:41:45,765
+Là, c'est très bien.
+
+526
+00:41:49,636 --> 00:41:51,479
+Tu n'es pas le Mandarin.
+
+527
+00:41:51,556 --> 00:41:53,638
+Si ? Tu l'es ?
+
+528
+00:41:55,156 --> 00:41:56,806
+Tu te souviens pas.
+
+529
+00:41:56,876 --> 00:41:58,002
+Pourquoi est-ce que
+je ne suis pas surprise ?
+
+530
+00:41:58,196 --> 00:42:00,358
+Ne le prenez pas mal. Je me souviens
+pas de ce que j'ai mangé ce matin.
+
+531
+00:42:00,436 --> 00:42:01,881
+<i>Des gaufres sans gluten, monsieur.</i>
+
+532
+00:42:01,956 --> 00:42:03,287
+C'est vrai.
+
+533
+00:42:03,476 --> 00:42:06,286
+Bon, écoute, il faut que je sois seul
+avec toi, ailleurs qu'ici.
+
+534
+00:42:06,356 --> 00:42:07,357
+C'est urgent.
+
+535
+00:42:09,316 --> 00:42:13,640
+Normalement, je serais partant,
+mais maintenant je suis en couple.
+
+536
+00:42:13,716 --> 00:42:14,763
+C'est...
+
+537
+00:42:16,116 --> 00:42:17,606
+- Avec elle.
+- Tony ?
+
+538
+00:42:18,956 --> 00:42:20,242
+- Il y a quelqu'un ?
+- Ouais,
+
+539
+00:42:20,316 --> 00:42:22,159
+- c'est Maya Hansen.
+- Ah...
+
+540
+00:42:22,436 --> 00:42:24,279
+Une vieille amie botaniste
+
+541
+00:42:24,356 --> 00:42:26,757
+que j'ai connue, à peine.
+
+542
+00:42:26,956 --> 00:42:28,526
+Pitié, me dis pas qu'il y a
+un gamin de 12 ans
+
+543
+00:42:28,636 --> 00:42:29,717
+qui m'attend dans la voiture
+et que j'ai jamais vu.
+
+544
+00:42:29,796 --> 00:42:30,797
+Il a 13 ans.
+
+545
+00:42:30,876 --> 00:42:32,685
+Non, j'ai besoin de ton aide.
+
+546
+00:42:32,756 --> 00:42:34,326
+Mais pour quoi faire ?
+Pourquoi maintenant ?
+
+547
+00:42:34,396 --> 00:42:37,684
+J'ai lu les journaux et franchement,
+je ne pense pas que tu tiendras la semaine.
+
+548
+00:42:37,756 --> 00:42:38,803
+Je survivrai.
+
+549
+00:42:39,196 --> 00:42:40,197
+Désolée, avec Happy à l'hôpital,
+
+550
+00:42:40,316 --> 00:42:42,364
+je ne savais pas qu'on attendait
+de la visite.
+
+551
+00:42:42,436 --> 00:42:44,325
+- On n'en attendait pas.
+- Et des ex-petites amies.
+
+552
+00:42:44,396 --> 00:42:46,125
+- C'en est pas vraiment une.
+- Non, pas vraiment. Je...
+
+553
+00:42:46,236 --> 00:42:49,399
+- c'était juste un soir.
+- Ouais.
+
+554
+00:42:49,476 --> 00:42:51,205
+C'est comme ça que tu faisais, hein ?
+
+555
+00:42:51,276 --> 00:42:53,597
+- C'était une super soirée.
+- Ouais. Enfin, tu sais.
+
+556
+00:42:53,676 --> 00:42:55,599
+- Tu t'es épargné bien des soucis.
+- Quoi ?
+
+557
+00:42:55,676 --> 00:42:57,280
+- J'en suis sûr.
+- Crois-moi. On s'en va de la ville.
+
+558
+00:42:57,356 --> 00:42:58,357
+Ok. On a déjà eu cette conversation.
+
+559
+00:42:58,436 --> 00:42:59,483
+- Non.
+- Si !
+
+560
+00:42:59,556 --> 00:43:01,516
+- L'homme a dit non.
+- Immédiatement et indéfiniment.
+
+561
+00:43:01,596 --> 00:43:03,157
+- Chérie...
+- Excellente idée. Allons-y.
+
+562
+00:43:03,196 --> 00:43:05,847
+Désolée, c'est une idée horrible.
+S'il te plaît, ne touche pas à ses sacs.
+
+563
+00:43:05,916 --> 00:43:07,406
+C'est comme ça que
+se comportent les gens normaux.
+
+564
+00:43:07,596 --> 00:43:09,678
+Je ne peux pas te protéger là-dehors.
+
+565
+00:43:09,756 --> 00:43:11,599
+Est-ce que... C'est normal ça ?
+
+566
+00:43:11,796 --> 00:43:13,844
+- Malheureusement, c'est très normal.
+- Oui, c'est normal !
+
+567
+00:43:13,916 --> 00:43:15,566
+C'est un gros lapin. Détends-toi !
+
+568
+00:43:15,916 --> 00:43:16,963
+Calme-toi.
+
+569
+00:43:17,036 --> 00:43:18,925
+- Je t'ai acheté ça.
+- Je suis au courant.
+
+570
+00:43:19,036 --> 00:43:20,367
+Tu ne m'as même pas dit si tu l'aimais.
+
+571
+00:43:20,436 --> 00:43:21,722
+Je ne l'aime pas.
+
+572
+00:43:21,796 --> 00:43:22,797
+Je te l'ai demandé trois...
+Tu ne l'aimes pas.
+
+573
+00:43:23,036 --> 00:43:24,083
+- On quitte la maison.
+- Les gars ?
+
+574
+00:43:24,156 --> 00:43:25,282
+C'est même pas négociable.
+
+575
+00:43:25,356 --> 00:43:27,563
+- On peut, hum...
+- J'ai dit non. Quoi ?
+
+576
+00:43:27,636 --> 00:43:28,876
+Il faut qu'on s'inquiète de ça ?
+
+577
+00:44:18,356 --> 00:44:19,357
+Je t'ai eu.
+
+578
+00:44:19,596 --> 00:44:21,598
+Je t'ai eu en premier.
+
+579
+00:44:21,676 --> 00:44:23,041
+Comme je l'ai dit,
+on ne peut pas rester ici.
+
+580
+00:44:30,756 --> 00:44:31,757
+Oh !
+
+581
+00:44:31,836 --> 00:44:34,407
+Bouge ! Je suis juste derrière toi.
+
+582
+00:44:34,876 --> 00:44:36,401
+Oh !
+
+583
+00:44:38,636 --> 00:44:40,116
+Prends-la. Je vais trouver un autre chemin.
+
+584
+00:44:40,996 --> 00:44:42,441
+Arrête de t'arrêter.
+Prends-la. Sors dehors.
+
+585
+00:44:43,236 --> 00:44:44,567
+Bouge !
+
+586
+00:45:06,916 --> 00:45:08,645
+Mon Dieu. Tony !
+
+587
+00:45:22,916 --> 00:45:25,806
+<i>Monsieur, Mme Potts est sortie du bâtiment.</i>
+
+588
+00:45:57,916 --> 00:45:59,247
+Jarvis, où sont les réacteurs de vol ?
+
+589
+00:45:59,396 --> 00:46:01,364
+<i>J'y travaille, monsieur.
+C'est un prototype.</i>
+
+590
+00:46:16,356 --> 00:46:17,482
+Ça fait un.
+
+591
+00:46:19,516 --> 00:46:21,996
+<i>Monsieur, l'armure n'est pas prête
+pour le combat.</i>
+
+592
+00:46:37,876 --> 00:46:39,082
+Ça fait deux.
+
+593
+00:46:42,876 --> 00:46:43,877
+Oh.
+
+594
+00:47:51,916 --> 00:47:53,964
+Tony !
+
+595
+00:48:27,677 --> 00:48:29,361
+<i>Monsieur, respirez un grand coup.</i>
+
+596
+00:48:44,877 --> 00:48:46,925
+<i>Puissance de vol rétablie.</i>
+
+597
+00:49:03,922 --> 00:49:04,923
+Qu'est-ce que c'est ?
+
+598
+00:49:05,007 --> 00:49:06,049
+Ne bouge pas.
+
+599
+00:49:13,598 --> 00:49:15,976
+Ça ne vient pas de la Terre.
+Qu'est-ce que c'est ?
+
+600
+00:49:16,768 --> 00:49:18,437
+Nous l'ignorons.
+
+601
+00:49:19,146 --> 00:49:23,108
+Mais elle ne survivra pas à la quantité
+d'énergie qui pulse en elle.
+
+602
+00:49:28,655 --> 00:49:30,282
+C'est un générateur de champ quantique,
+n'est-ce pas ?
+
+603
+00:49:30,949 --> 00:49:32,784
+C'est une forge d'âmes.
+
+604
+00:49:32,909 --> 00:49:36,121
+Est-ce qu'une forge d'âmes transfère de
+l'énergie moléculaire d'un endroit à un autre ?
+
+605
+00:49:38,999 --> 00:49:40,042
+Oui.
+
+606
+00:49:40,167 --> 00:49:41,918
+Générateur de champ quantique.
+
+607
+00:49:43,045 --> 00:49:45,964
+Mes mots ne sont-ils que du bruit
+que tu ignores totalement ?
+
+608
+00:49:46,131 --> 00:49:47,257
+Elle est malade.
+
+609
+00:49:47,382 --> 00:49:49,634
+Elle est mortelle.
+
+610
+00:49:49,801 --> 00:49:51,344
+La maladie est leur trait caractéristique.
+
+611
+00:49:51,470 --> 00:49:53,096
+Je l'ai amenée ici
+parce que nous pouvons l'aider.
+
+612
+00:49:53,180 --> 00:49:55,098
+Elle n'a pas plus sa place ici à Asgard
+
+613
+00:49:55,265 --> 00:49:58,643
+qu'une chèvre à une table de banquet.
+
+614
+00:49:58,810 --> 00:50:00,395
+Est-ce qu'il vient de...
+
+615
+00:50:00,479 --> 00:50:02,064
+Pour qui vous prenez-vous ?
+
+616
+00:50:02,147 --> 00:50:04,691
+Je suis Odin, Roi d'Asgard.
+
+617
+00:50:04,858 --> 00:50:06,401
+Protecteur des Neuf Royaumes.
+
+618
+00:50:08,153 --> 00:50:09,196
+Eh bien, je suis...
+
+619
+00:50:09,321 --> 00:50:12,157
+Je sais très bien qui vous êtes,
+Jane Foster.
+
+620
+00:50:13,116 --> 00:50:14,493
+Tu as parlé de moi à ton père ?
+
+621
+00:50:15,368 --> 00:50:16,828
+Quelque chose est en elle, Père.
+
+622
+00:50:16,953 --> 00:50:18,121
+Quelque chose que je n'ai jamais vu.
+
+623
+00:50:18,288 --> 00:50:19,498
+Son monde a ses guérisseurs.
+
+624
+00:50:19,623 --> 00:50:21,500
+On les appelle des "médecins".
+Qu'ils s'en occupent.
+
+625
+00:50:21,666 --> 00:50:23,460
+Gardes, ramenez-la sur Midgard.
+
+626
+00:50:24,836 --> 00:50:26,338
+Non, je ne...
+
+627
+00:50:28,173 --> 00:50:29,257
+...la toucherais pas.
+
+628
+00:50:29,382 --> 00:50:30,675
+Jane, ça va ?
+
+629
+00:50:31,218 --> 00:50:32,344
+Oui.
+
+630
+00:50:36,056 --> 00:50:37,307
+C'est impossible.
+
+631
+00:50:38,517 --> 00:50:41,269
+L'infection... Elle la défend.
+
+632
+00:50:41,895 --> 00:50:43,188
+Non.
+
+633
+00:50:43,688 --> 00:50:45,357
+Elle se défend elle-même.
+
+634
+00:50:46,399 --> 00:50:48,401
+Viens avec moi.
+
+635
+00:50:48,527 --> 00:50:52,322
+Il existe des reliques qui datent
+d'avant l'univers lui-même.
+
+636
+00:50:52,489 --> 00:50:56,368
+Ce qui se trouve en elle
+semble être l'une d'elles.
+
+637
+00:50:57,369 --> 00:50:59,871
+Les Neuf Royaumes ne sont pas éternels.
+
+638
+00:51:00,038 --> 00:51:01,206
+Ils ont eu une aube
+
+639
+00:51:01,373 --> 00:51:02,541
+tout comme ils auront un crépuscule.
+
+640
+00:51:03,875 --> 00:51:04,876
+Mais avant cette aube,
+
+641
+00:51:05,043 --> 00:51:11,383
+les forces des ténèbres, les Elfes Noirs,
+régnaient en maîtres absolus et incontestés.
+
+642
+00:51:13,343 --> 00:51:14,636
+"Nés de la nuit éternelle,
+
+643
+00:51:14,761 --> 00:51:17,597
+les Elfes Noirs viennent
+dérober la lumière."
+
+644
+00:51:18,056 --> 00:51:21,476
+Je connais ces histoires. Mère nous
+les racontait quand nous étions enfants.
+
+645
+00:51:21,560 --> 00:51:24,813
+Leur chef Malekith
+a fait une arme de cette obscurité
+
+646
+00:51:24,896 --> 00:51:26,481
+et on l'appelait l'Aether.
+
+647
+00:51:26,565 --> 00:51:29,609
+Alors que les autres reliques apparaissent
+souvent sous forme de pierres,
+
+648
+00:51:29,693 --> 00:51:32,362
+l'Aether est fluide et change constamment.
+
+649
+00:51:32,529 --> 00:51:35,115
+Il transforme la matière en matière noire.
+
+650
+00:51:35,240 --> 00:51:38,827
+Il cherche des corps hôtes,
+puisant sa force dans leur force vitale.
+
+651
+00:51:40,078 --> 00:51:43,039
+Malekith a cherché à utiliser
+le pouvoir de l'Aether
+
+652
+00:51:43,206 --> 00:51:46,960
+pour replonger l'univers dans les ténèbres.
+
+653
+00:51:47,627 --> 00:51:50,255
+Mais, après des éternités d'bains de sang,
+
+654
+00:51:50,338 --> 00:51:52,924
+mon père Bor a finalement triomphé,
+
+655
+00:51:53,091 --> 00:51:57,596
+instaurant une paix
+qui a duré des milliers d'années.
+
+656
+00:51:58,597 --> 00:51:59,764
+Qu'est-il arrivé ?
+
+657
+00:52:01,057 --> 00:52:02,976
+Il les a tous tués.
+
+658
+00:52:03,101 --> 00:52:05,270
+Tu en es sûr ?
+
+659
+00:52:05,353 --> 00:52:07,355
+L'Aether était censé
+avoir été détruit avec eux,
+
+660
+00:52:07,439 --> 00:52:08,690
+et pourtant le voilà.
+
+661
+00:52:10,108 --> 00:52:12,277
+Les Elfes Noirs sont morts.
+
+662
+00:53:09,292 --> 00:53:11,544
+L'Aether nous réveille.
+
+663
+00:53:11,711 --> 00:53:15,173
+La Convergence est de retour.
+
+664
+00:53:15,628 --> 00:53:17,129
+Regardez par ici.
+
+665
+00:53:17,296 --> 00:53:19,173
+Quelle que soit votre mission,
+oubliez-la.
+
+666
+00:53:19,382 --> 00:53:20,383
+C'est de Niveau 1.
+
+667
+00:53:20,925 --> 00:53:22,635
+Contactez le Département des Transports.
+
+668
+00:53:22,844 --> 00:53:24,387
+Tous les feux du district
+passent au rouge.
+
+669
+00:53:24,887 --> 00:53:27,014
+Fermez tous les aéroports de Washington,
+
+670
+00:53:27,390 --> 00:53:29,058
+BWI, IAD et Reagan.
+
+671
+00:53:29,267 --> 00:53:31,894
+Toutes les caméras de sécurité
+de la ville passent par cet écran juste là.
+
+672
+00:53:33,104 --> 00:53:34,188
+Scannez toutes les sources ouvertes,
+
+673
+00:53:34,772 --> 00:53:36,107
+téléphones, ordinateurs,
+
+674
+00:53:36,440 --> 00:53:37,733
+PDA. N'importe quoi.
+
+675
+00:53:38,568 --> 00:53:39,735
+Si quelqu'un fait un poste sur ce type,
+
+676
+00:53:39,944 --> 00:53:40,987
+je veux le savoir.
+
+677
+00:53:41,696 --> 00:53:43,239
+Avec tout le respect que je vous dois,
+si le S.H.I.E.L.D. mène
+
+678
+00:53:43,489 --> 00:53:46,200
+une chasse à l'homme contre Captain
+America, on mérite de savoir pourquoi.
+
+679
+00:53:46,742 --> 00:53:48,119
+Parce qu'il nous a menti.
+
+680
+00:53:49,745 --> 00:53:53,249
+Captain Rogers détient des informations
+sur la mort du Directeur Fury.
+
+681
+00:53:53,791 --> 00:53:55,376
+Il a refusé de les partager.
+
+682
+00:53:56,419 --> 00:53:58,546
+Aussi difficile que ce soit à accepter,
+
+683
+00:53:59,630 --> 00:54:02,925
+Captain America est
+un fugitif du S.H.I.E.L.D.
+
+684
+00:54:30,322 --> 00:54:31,365
+- Il est où ?
+- En sécurité.
+
+685
+00:54:31,532 --> 00:54:33,159
+- Mieux que ça.
+- Tu l'as eu où ?
+
+686
+00:54:33,367 --> 00:54:34,618
+Pourquoi je te le dirais ?
+
+687
+00:54:34,827 --> 00:54:36,871
+Fury te l'a donné. Pourquoi ?
+
+688
+00:54:37,079 --> 00:54:38,456
+- Qu'est-ce qu'il y a dessus ?
+- J'en sais rien.
+
+689
+00:54:38,664 --> 00:54:39,665
+Arrête de mentir.
+
+690
+00:54:39,874 --> 00:54:41,792
+Je fais seulement genre
+de tout savoir, Rogers.
+
+691
+00:54:42,793 --> 00:54:44,895
+Je parie que tu savais que Fury
+avait engagé les pirates, non ?
+
+692
+00:54:45,796 --> 00:54:48,916
+C'est logique. Le navire était compromis,
+Fury avait besoin d'entrer, toi aussi.
+
+693
+00:54:48,924 --> 00:54:50,434
+Je ne te le demanderai pas deux fois.
+
+694
+00:54:52,011 --> 00:54:53,220
+Je sais qui a tué Fury.
+
+695
+00:54:57,183 --> 00:54:59,643
+La majeure partie des services de
+renseignement ne croit pas à son existence.
+
+696
+00:54:59,852 --> 00:55:02,688
+Ceux qui y croient l'appellent
+le Winter Soldier.
+
+697
+00:55:02,897 --> 00:55:04,899
+On lui attribue plus de
+deux douzaines d'assassinats
+
+698
+00:55:05,107 --> 00:55:06,984
+au cours des 50 dernières années.
+
+699
+00:55:07,443 --> 00:55:08,986
+C'est donc une histoire de fantômes.
+
+700
+00:55:09,361 --> 00:55:12,406
+Il y a cinq ans, j'escortais un ingénieur
+nucléaire hors d'Iran.
+
+701
+00:55:12,615 --> 00:55:14,909
+Quelqu'un a flingué
+mes pneus près d'Odessa.
+
+702
+00:55:15,117 --> 00:55:17,369
+On a perdu le contrôle,
+on est tombés direct dans un ravin.
+
+703
+00:55:17,578 --> 00:55:18,871
+Je nous ai sortis de là.
+
+704
+00:55:19,080 --> 00:55:20,956
+Mais le Winter Soldier était là.
+
+705
+00:55:21,707 --> 00:55:24,001
+Je protégeais mon ingénieur alors il a tiré
+
+706
+00:55:24,335 --> 00:55:25,336
+à travers moi pour l'atteindre.
+
+707
+00:55:26,170 --> 00:55:27,254
+Balle soviétique.
+
+708
+00:55:27,880 --> 00:55:30,466
+Pas de rayures. Adieu les bikinis.
+
+709
+00:55:31,967 --> 00:55:33,844
+Ouais, je parie que tu dois être terrible
+dedans maintenant.
+
+710
+00:55:36,597 --> 00:55:39,100
+Se lancer à sa poursuite est une impasse.
+Je sais, j'ai essayé.
+
+711
+00:55:40,476 --> 00:55:42,520
+Comme tu l'as dit,
+c'est une histoire de fantômes.
+
+712
+00:55:47,399 --> 00:55:49,276
+Eh bien, voyons ce que ce fantôme veut.
+
+713
+00:55:49,359 --> 00:55:50,565
+<i>Monsieur ?</i>
+
+714
+00:55:50,879 --> 00:55:52,369
+<i>Monsieur !</i>
+
+715
+00:55:53,039 --> 00:55:55,485
+Très bien, coupe l'alarme. J'ai compris.
+
+716
+00:55:55,559 --> 00:55:58,529
+<i>C'est l'alerte d'urgence déclenchée
+par la baisse d'énergie sous les 5%.</i>
+
+717
+00:55:58,599 --> 00:55:59,600
+Oh...
+
+718
+00:56:02,039 --> 00:56:03,245
+Oh !
+
+719
+00:56:36,599 --> 00:56:39,569
+Il neige, non ? On est où,
+dans le nord de l'État ?
+
+720
+00:56:39,639 --> 00:56:43,360
+<i>Nous sommes à huit kilomètres
+de Rose Hill, dans le Tennessee.</i>
+
+721
+00:56:43,439 --> 00:56:44,884
+Pourquoi ?
+
+722
+00:56:44,959 --> 00:56:47,610
+Jarvis. C'était pas mon idée.
+
+723
+00:56:48,319 --> 00:56:50,401
+Qu'est-ce qu'on fait là ?
+C'est à des milliers de kilomètres !
+
+724
+00:56:50,479 --> 00:56:51,924
+Il faut que je retrouve Pepper.
+Il faut que je...
+
+725
+00:56:52,439 --> 00:56:54,760
+<i>J'ai préparé un plan de vol.
+C'était l'emplacement.</i>
+
+726
+00:56:54,839 --> 00:56:55,886
+Qui t'a demandé ?
+
+727
+00:56:56,639 --> 00:56:57,919
+- Ouvre l'armure.
+- <i>Je...</i>
+
+728
+00:56:57,959 --> 00:56:59,165
+<i>Je crois que je dysfonctionne, monsieur.</i>
+
+729
+00:56:59,239 --> 00:57:00,240
+Ouvre-la, J.
+
+730
+00:57:07,399 --> 00:57:08,446
+Ça caille.
+
+731
+00:57:16,639 --> 00:57:18,243
+Je vais peut-être me blottir
+à nouveau pour un...
+
+732
+00:57:18,479 --> 00:57:21,244
+<i>Je crois en fait que j'ai besoin
+de dormir maintenant, monsieur.</i>
+
+733
+00:57:21,519 --> 00:57:22,884
+Jarvis.
+
+734
+00:57:25,039 --> 00:57:26,484
+Jarvis ?
+
+735
+00:57:28,999 --> 00:57:31,161
+Ne me laisse pas, mon vieux.
+
